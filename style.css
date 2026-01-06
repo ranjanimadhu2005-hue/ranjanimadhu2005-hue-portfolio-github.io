@@ -1,0 +1,162 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, Helvetica, sans-serif;
+}
+body{
+  background:#fff0f5; /* light pink */
+  color:#333;
+  scroll-behavior: smooth;
+}
+
+/* Header */
+header{
+  background:#ff69b4; /* hot pink */
+  padding:20px;
+}
+nav{
+  display:flex;
+  justify-content:space-between;
+  align-items:center;
+}
+nav .logo{
+  font-size:24px;
+  color:white;
+}
+nav ul{
+  list-style:none;
+  display:flex;
+  gap:20px;
+}
+nav ul li a{
+  color:white;
+  text-decoration:none;
+  font-weight:bold;
+  transition:0.3s;
+}
+nav ul li a:hover{
+  color:#ffe4e1;
+}
+.theme-btn{
+  background:none;
+  border:none;
+  font-size:22px;
+  cursor:pointer;
+  color:white;
+}
+
+/* Hero Section */
+.hero{
+  background:#ffb6c1; /* soft pink */
+  color:#333;
+  height:350px;
+  display:flex;
+  flex-direction:column;
+  justify-content:center;
+  align-items:center;
+  text-align:center;
+}
+.hero span{
+  color:#ff1493; /* deeper pink for name */
+}
+.profile-img{
+  width:140px;
+  height:140px;
+  border-radius:50%;
+  object-fit:cover;
+  border:3px solid white;
+  margin-bottom:15px;
+}
+.resume-btn{
+  padding:10px 20px;
+  background:#ff69b4;
+  text-decoration:none;
+  color:white;
+  font-weight:bold;
+  border-radius:8px;
+  margin-top:10px;
+  display:inline-block;
+  transition:0.3s;
+}
+.resume-btn:hover{
+  background:#ff1493;
+  transform: scale(1.05);
+}
+
+/* Social Links */
+.social-links{
+  margin-top:15px;
+  display:flex;
+  gap:15px;
+}
+.social-links a{
+  color:#ff1493;
+  text-decoration:none;
+  font-weight:bold;
+  transition:0.3s;
+}
+.social-links a:hover{
+  color:#ff69b4;
+  transform: scale(1.1);
+}
+
+/* Sections */
+section{
+  padding:40px;
+  opacity:0;
+  transform: translateY(20px);
+  transition: all 0.8s ease-out;
+}
+section.show{
+  opacity:1;
+  transform: translateY(0);
+}
+h2{
+  margin-bottom:15px;
+  color:#ff1493;
+}
+ul li{
+  padding:5px 0;
+}
+.skill-box{
+  display:flex;
+  gap:10px;
+  flex-wrap:wrap;
+}
+.skill{
+  background:white;
+  border:1px solid #ffc0cb;
+  padding:10px 20px;
+  border-radius:10px;
+  box-shadow:0 0 5px rgba(0,0,0,0.1);
+  transition:0.3s;
+}
+.skill:hover{
+  transform: scale(1.1);
+}
+
+/* Footer */
+footer{
+  background:#ff69b4;
+  color:white;
+  text-align:center;
+  padding:25px;
+}
+
+/* Dark Mode */
+.dark{
+  background:#333;
+  color:white;
+}
+.dark header{
+  background:#222;
+}
+.dark footer{
+  background:#222;
+  color:white;
+}
+.dark .hero{
+  background:#444;
+}
+
